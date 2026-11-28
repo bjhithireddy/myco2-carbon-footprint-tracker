@@ -1,0 +1,32 @@
+.action-sheet__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.action-sheet__title {
+  font-family: var(--font-serif);
+  font-size: 22px;
+  color: var(--ink-forest);
+  line-height: 1.25;
+}
+
+.action-sheet__close {
+  width: 32px;
+  height: 32px;
+  border-radius: 16px;
+  background: var(--bg-cream);
+  color: var(--ink-forest);
+  font-size: 16px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.action-sheet__close:hover {
+  background: var(--pastel-sage);
+}

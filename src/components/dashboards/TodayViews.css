@@ -1,0 +1,796 @@
+.dash-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 6px 24px 18px;
+}
+
+/* Shared pills & progress */
+.pill-ivory {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--surface-ivory);
+  color: var(--ink-forest);
+  border-radius: 14px;
+  padding: 5px 11px;
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+.pill-sage {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--pastel-sage);
+  color: var(--ink-forest);
+  border-radius: 14px;
+  padding: 6px 11px;
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+.pill-peach {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--pastel-peach);
+  color: var(--ink-forest);
+  border-radius: 13px;
+  padding: 5px 11px;
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+.progress-bar-track {
+  height: 5px;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  border-radius: 3px;
+  transition: width 0.25s ease;
+}
+
+.section-heading-serif {
+  font-family: var(--font-serif);
+  font-size: 21px;
+  font-weight: 400;
+  color: var(--ink-forest);
+  line-height: 1.3;
+}
+
+/* =========================================================
+   1. YOUNG EXPLORERS (13-17)
+   ========================================================= */
+.ye-hero {
+  background: var(--pastel-lavender);
+  border-radius: 26px;
+  padding: 16px 12px 16px 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  position: relative;
+  overflow: hidden;
+  min-height: 203px;
+  margin-bottom: 14px;
+}
+
+.ye-hero__left {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  z-index: 1;
+  max-width: 175px;
+}
+
+.ye-hero__title {
+  font-family: var(--font-serif);
+  font-size: 26px;
+  font-weight: 400;
+  line-height: 1.25;
+  color: var(--ink-forest);
+  margin: 14px 0 10px;
+}
+
+.ye-hero__choices {
+  font-size: 12px;
+  color: var(--ink-forest);
+  margin-bottom: 10px;
+}
+
+.ye-hero__points-label {
+  font-size: 10px;
+  color: var(--ink-sage);
+  margin-top: 6px;
+}
+
+.ye-hero__art {
+  align-self: flex-end;
+  margin-right: -6px;
+  margin-bottom: -4px;
+}
+
+@media (max-width: 375px) {
+  .ye-hero__art {
+    transform: scale(0.86);
+    transform-origin: bottom right;
+  }
+}
+
+.ye-status-row {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 22px;
+}
+
+.ye-badges {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--ink-forest);
+}
+
+.ye-missions-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.ye-see-all {
+  font-size: 11px;
+  color: var(--ink-sage);
+  padding: 4px 0;
+}
+
+.ye-see-all:hover {
+  color: var(--ink-forest);
+}
+
+.ye-mission-list {
+  margin-bottom: 18px;
+}
+
+.ye-mission-row {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 8px 0;
+  transition: opacity 0.15s ease;
+}
+
+.ye-mission-row + .ye-mission-divider {
+  height: 1px;
+  background: var(--border-stone);
+  margin-left: 63px;
+}
+
+.ye-mission-tile {
+  width: 49px;
+  height: 49px;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.ye-mission-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.ye-mission-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ink-forest);
+  margin-bottom: 2px;
+}
+
+.ye-mission-sub {
+  font-size: 12px;
+  color: var(--ink-sage);
+}
+
+.ye-mission-pts {
+  min-width: 52px;
+  height: 26px;
+  border-radius: 13px;
+  background: var(--surface-ivory);
+  color: var(--ink-forest);
+  font-size: 11px;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 10px;
+  flex-shrink: 0;
+  transition: background-color 0.16s ease, color 0.16s ease;
+}
+
+.ye-mission-pts--done {
+  background: var(--ink-forest);
+  color: var(--bg-cream);
+}
+
+.ye-quiz-card {
+  width: 100%;
+  background: var(--pastel-peach);
+  border-radius: 18px;
+  padding: 13px 18px 15px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+  transition: transform 0.15s ease;
+}
+
+.ye-quiz-card:hover {
+  transform: translateY(-1px);
+}
+
+.ye-quiz-card__eyebrow {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: var(--ink-forest);
+  margin-bottom: 5px;
+}
+
+.ye-quiz-card__q {
+  font-family: var(--font-serif);
+  font-size: 17px;
+  line-height: 1.3;
+  color: var(--ink-forest);
+}
+
+.ye-fact {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 12px;
+  line-height: 1.35;
+  color: var(--ink-sage);
+  padding-bottom: 4px;
+}
+
+/* =========================================================
+   2. CAMPUS LIFESTYLE (18-25)
+   ========================================================= */
+.campus-hero {
+  background: var(--pastel-sky);
+  border-radius: 24px;
+  padding: 17px 18px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 176px;
+  margin-bottom: 22px;
+}
+
+.campus-hero__eyebrow {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: var(--ink-forest);
+  margin-bottom: 6px;
+}
+
+.campus-hero__metric-row {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.campus-hero__value {
+  font-family: var(--font-serif);
+  font-size: 47px;
+  line-height: 1.1;
+  color: var(--ink-forest);
+}
+
+.campus-hero__unit {
+  font-size: 13px;
+  color: var(--ink-forest);
+}
+
+.campus-hero__goal {
+  font-size: 11px;
+  color: var(--ink-sage);
+  margin-top: 10px;
+}
+
+.campus-cats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin: 14px 0 24px;
+}
+
+.campus-cat-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 6px;
+}
+
+.campus-cat-tile {
+  width: 100%;
+  height: 45px;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.15s ease;
+}
+
+.campus-cat-btn:hover .campus-cat-tile {
+  transform: translateY(-1px);
+}
+
+.campus-cat-label {
+  font-size: 12px;
+  color: var(--ink-sage);
+}
+
+.campus-cat-value {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ink-forest);
+}
+
+.campus-challenge {
+  width: 100%;
+  background: var(--ink-forest);
+  border-radius: 21px;
+  padding: 15px 17px 16px;
+  color: var(--bg-cream);
+  margin-bottom: 18px;
+  transition: transform 0.15s ease;
+}
+
+.campus-challenge:hover {
+  transform: translateY(-1px);
+}
+
+.campus-challenge__eyebrow {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: var(--pastel-sage);
+  margin-bottom: 8px;
+}
+
+.campus-challenge__title {
+  font-family: var(--font-serif);
+  font-size: 22px;
+  color: var(--bg-cream);
+  margin-bottom: 6px;
+}
+
+.campus-challenge__desc {
+  font-size: 12px;
+  color: var(--pastel-sage);
+  margin-bottom: 14px;
+}
+
+.campus-challenge__progress-row {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.campus-challenge__count {
+  font-size: 12px;
+  color: var(--bg-cream);
+  flex-shrink: 0;
+}
+
+.campus-wallet-card {
+  width: 100%;
+  background: var(--pastel-peach);
+  border-radius: 18px;
+  padding: 14px 16px 15px 17px;
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  transition: transform 0.15s ease;
+}
+
+.campus-wallet-card:hover {
+  transform: translateY(-1px);
+}
+
+.campus-wallet-card__icon {
+  margin-top: 4px;
+}
+
+.campus-wallet-card__body {
+  flex: 1;
+}
+
+.campus-wallet-card__title {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--ink-forest);
+  margin-bottom: 5px;
+}
+
+.campus-wallet-card__text {
+  font-size: 12px;
+  line-height: 1.35;
+  color: var(--ink-forest);
+}
+
+.campus-wallet-card__chev {
+  align-self: flex-end;
+  margin-bottom: 2px;
+}
+
+/* =========================================================
+   3. WORKING LIFESTYLE (26-45)
+   ========================================================= */
+.working-top-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.working-kpi-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.working-kpi__value {
+  font-family: var(--font-serif);
+  font-size: 52px;
+  line-height: 1.05;
+  color: var(--ink-forest);
+  margin-bottom: 4px;
+}
+
+.working-kpi__unit {
+  font-size: 14px;
+  color: var(--ink-sage);
+  margin-bottom: 12px;
+}
+
+.working-donut {
+  position: relative;
+  width: 135px;
+  height: 135px;
+  flex-shrink: 0;
+}
+
+.working-donut__seg {
+  position: absolute;
+}
+
+.working-donut__seg img {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  display: block;
+}
+
+.working-donut__seg--elec {
+  inset: 0 0 11.95% 50.97%;
+}
+
+.working-donut__seg--commute {
+  inset: 66.31% 19.5% 0 4.58%;
+}
+
+.working-donut__seg--shop {
+  inset: 15.74% 78.41% 31.39% 0;
+}
+
+.working-donut__seg--travel {
+  inset: 0 50.97% 78.11% 15.34%;
+}
+
+.working-donut__center {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  text-align: center;
+}
+
+.working-donut__label {
+  font-size: 10px;
+  color: var(--ink-sage);
+}
+
+.working-divider {
+  height: 1px;
+  background: var(--border-stone);
+  margin-bottom: 18px;
+}
+
+.working-breakdown {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px 18px;
+  margin-bottom: 28px;
+}
+
+.working-cat {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+}
+
+.working-cat__left {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding-top: 3px;
+}
+
+.working-cat__marker {
+  width: 20px;
+  height: 3px;
+  border-radius: 2px;
+}
+
+.working-cat__label {
+  font-size: 12px;
+  color: var(--ink-sage);
+  margin-bottom: 4px;
+}
+
+.working-cat__value {
+  font-size: 19px;
+  font-weight: 500;
+  color: var(--ink-forest);
+}
+
+.working-rec-card {
+  width: 100%;
+  background: var(--pastel-sage);
+  border-radius: 18px;
+  padding: 14px 8px 14px 17px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 12px 0 18px;
+  transition: transform 0.15s ease;
+}
+
+.working-rec-card:hover {
+  transform: translateY(-1px);
+}
+
+.working-rec-card__eyebrow {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: var(--ink-forest);
+  margin-bottom: 7px;
+}
+
+.working-rec-card__title {
+  font-family: var(--font-serif);
+  font-size: 19px;
+  color: var(--ink-forest);
+  margin-bottom: 6px;
+}
+
+.working-rec-card__body {
+  font-size: 12px;
+  line-height: 1.35;
+  color: var(--ink-forest);
+}
+
+.working-compact-rec {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 6px 0;
+}
+
+.working-compact-rec__body {
+  flex: 1;
+}
+
+.working-compact-rec__title {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ink-forest);
+  margin-bottom: 3px;
+}
+
+.working-compact-rec__sub {
+  font-size: 12px;
+  color: var(--ink-sage);
+}
+
+/* =========================================================
+   4. EVERYDAY LIVING (46+)
+   ========================================================= */
+.everyday-hero {
+  background: var(--pastel-sage);
+  border-radius: 22px;
+  padding: 17px 10px 18px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 177px;
+  margin-bottom: 24px;
+}
+
+.everyday-hero__eyebrow {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: var(--ink-forest);
+  margin-bottom: 12px;
+}
+
+.everyday-hero__title {
+  font-family: var(--font-serif);
+  font-size: 25px;
+  line-height: 1.28;
+  color: var(--ink-forest);
+  margin-bottom: 14px;
+}
+
+.everyday-section-title {
+  font-family: var(--font-serif);
+  font-size: 22px;
+  color: var(--ink-forest);
+  margin-bottom: 13px;
+}
+
+.everyday-energy-card {
+  background: var(--surface-ivory);
+  border-radius: 17px;
+  padding: 15px 16px 16px 17px;
+  margin-bottom: 24px;
+}
+
+.everyday-energy-card__top {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-bottom: 8px;
+}
+
+.everyday-energy-card__label {
+  font-size: 16px;
+  color: var(--ink-forest);
+}
+
+.everyday-energy-card__bottom {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+}
+
+.everyday-energy-card__reading {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.everyday-energy-card__value {
+  font-family: var(--font-serif);
+  font-size: 36px;
+  line-height: 1.1;
+  color: var(--ink-forest);
+}
+
+.everyday-energy-card__unit {
+  font-size: 16px;
+  color: var(--ink-sage);
+}
+
+.everyday-energy-card__delta {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+}
+
+.everyday-energy-card__delta-pill {
+  background: var(--pastel-sage);
+  color: var(--ink-forest);
+  font-size: 13px;
+  font-weight: 500;
+  padding: 5px 14px;
+  border-radius: 14px;
+}
+
+.everyday-energy-card__delta-sub {
+  font-size: 11px;
+  color: var(--ink-sage);
+}
+
+.everyday-habit-row {
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 26px;
+}
+
+.everyday-habit-box {
+  width: 33px;
+  height: 33px;
+  border-radius: 11px;
+  border: 1.5px solid var(--border-stone);
+  background: var(--surface-ivory);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 4px;
+  flex-shrink: 0;
+  transition: background-color 0.16s ease, border-color 0.16s ease;
+}
+
+.everyday-habit-box--checked {
+  background: var(--ink-forest);
+  border-color: var(--ink-forest);
+}
+
+.everyday-habit-title {
+  font-size: 18px;
+  font-weight: 500;
+  color: var(--ink-forest);
+  margin-bottom: 4px;
+}
+
+.everyday-habit-sub {
+  font-size: 15px;
+  color: var(--ink-sage);
+}
+
+.everyday-wisdom-card {
+  width: 100%;
+  background: var(--pastel-peach);
+  border-radius: 18px;
+  padding: 13px 16px 14px;
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.everyday-wisdom-card__icon {
+  margin-top: 6px;
+}
+
+.everyday-wisdom-card__title {
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--ink-forest);
+  margin-bottom: 4px;
+}
+
+.everyday-wisdom-card__text {
+  font-size: 14px;
+  line-height: 1.35;
+  color: var(--ink-forest);
+}

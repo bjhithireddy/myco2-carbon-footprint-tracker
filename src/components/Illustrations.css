@@ -1,0 +1,105 @@
+.planet-illus {
+  position: relative;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.planet-illus--welcome {
+  width: 330px;
+  height: 275px;
+}
+
+.planet-illus--dashboard {
+  width: 170px;
+  height: 141.67px;
+}
+
+.planet-illus__layer {
+  position: absolute;
+}
+
+.planet-illus__layer img {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  display: block;
+}
+
+.planet-illus__sun {
+  top: 3.67%;
+  right: 5.56%;
+  bottom: 75%;
+  left: 78.59%;
+}
+
+.planet-illus__botanicals {
+  inset: 66.33% 12.5% 4.52% 12.5%;
+}
+
+.planet-illus__limbs {
+  inset: 41.33% 8.06% 9.7% 8.06%;
+}
+
+.planet-illus__globe {
+  inset: 7.95% 18% 16.96% 17.74%;
+}
+
+.planet-illus__continents {
+  inset: 9.67% 13.89% 22.18% 16.94%;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
+}
+
+.planet-illus__face {
+  inset: 48.67% 45.83% 46.54% 40.83%;
+}
+
+.planet-illus__grain {
+  inset: 26.15% 27.62% 23.48% 24.56%;
+}
+
+.planet-illus__sparkles {
+  inset: 21.33% 9.72% 34% 7.78%;
+}
+
+/* 4-chapter sprite strip matching Figma's Generated illustration frame */
+.chapter-illus-window {
+  position: relative;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.chapter-illus-strip {
+  position: absolute;
+  top: 0;
+  height: 100%;
+}
+
+.chapter-illus__slot {
+  position: absolute;
+}
+
+.chapter-illus__slot img {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  display: block;
+}
+
+.chapter-illus__slot--planet {
+  inset: 12.22% 81.71% 13.31% 6.71%;
+}
+
+.chapter-illus__slot--campus {
+  inset: 20.96% 55.62% 13.33% 27.97%;
+}
+
+.chapter-illus__slot--work {
+  inset: 20.56% 27.91% 12.78% 53.28%;
+}
+
+.chapter-illus__slot--home {
+  inset: 17.37% 1.81% 13.67% 77.97%;
+}

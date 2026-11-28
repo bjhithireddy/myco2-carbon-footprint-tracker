@@ -1,0 +1,40 @@
+/* MyCo2 Design Tokens — sourced directly from Figma */
+
+:root {
+  /* Palette */
+  --bg-cream: #faf6ed;
+  --bg-outer: #efe9dc;
+  --surface-ivory: #fffcf6;
+  --ink-forest: #24483e;
+  --ink-sage: #65766b;
+  --border-stone: #dbdfd2;
+
+  /* Age & Accent Pastels */
+  --pastel-sage: #dce7cf;
+  --pastel-sky: #dceaf0;
+  --pastel-peach: #f2d5c3;
+  --pastel-lavender: #e4def1;
+  --accent-sage: #a8c39b;
+
+  /* Typography */
+  --font-serif: 'Lora', Georgia, 'Times New Roman', serif;
+  --font-sans: 'DM Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+  /* Radii */
+  --radius-sm: 11px;
+  --radius-md: 15px;
+  --radius-lg: 18px;
+  --radius-xl: 22px;
+  --radius-2xl: 26px;
+  --radius-pill: 999px;
+
+  /* Layout */
+  --frame-width: 393px;
+  --frame-min-height: 900px;
+  --gutter: 24px;
+  --content-width: 345px;
+
+  /* Elevation */
+  --shadow-frame: 0 24px 60px rgba(36, 72, 62, 0.12), 0 4px 16px rgba(36, 72, 62, 0.06);
+  --shadow-sheet: 0 -10px 30px rgba(36, 72, 62, 0.14);
+}

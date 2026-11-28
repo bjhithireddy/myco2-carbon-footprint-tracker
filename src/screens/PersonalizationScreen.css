@@ -1,0 +1,293 @@
+.personalization-screen {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: var(--bg-cream);
+}
+
+.personalization-body {
+  padding: 6px 24px 16px;
+  flex: 1;
+  overflow-y: auto;
+}
+
+.personalization-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 32px;
+  margin-bottom: 10px;
+}
+
+.personalization-topbar__left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.personalization-back {
+  width: 28px;
+  height: 28px;
+  margin-left: -2px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
+}
+
+.personalization-back:hover {
+  background: rgba(36, 72, 62, 0.08);
+}
+
+.personalization-eyebrow {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: var(--ink-sage);
+  text-transform: uppercase;
+}
+
+.personalization-step {
+  font-size: 12px;
+  color: var(--ink-sage);
+}
+
+.personalization-progress {
+  width: 100%;
+  height: 3px;
+  border-radius: 2px;
+  background: var(--border-stone);
+  overflow: hidden;
+  margin-bottom: 22px;
+}
+
+.personalization-progress__fill {
+  height: 100%;
+  border-radius: 2px;
+  background: var(--ink-forest);
+  transition: width 0.24s ease;
+}
+
+.personalization-title {
+  font-family: var(--font-serif);
+  font-size: 30px;
+  font-weight: 400;
+  line-height: 1.28;
+  color: var(--ink-forest);
+  margin-bottom: 8px;
+}
+
+.personalization-subtitle {
+  font-size: 14px;
+  color: var(--ink-sage);
+  margin-bottom: 22px;
+}
+
+.personalization-question {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--ink-forest);
+  margin-bottom: 14px;
+}
+
+.personalization-subquestion-hint {
+  font-size: 12px;
+  color: var(--ink-sage);
+  margin-top: -8px;
+  margin-bottom: 14px;
+}
+
+/* 2x2 Chapter grid matching Figma 165x145 cards with 15px gap */
+.chapter-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 13px 15px;
+  margin-bottom: 22px;
+}
+
+.chapter-card {
+  position: relative;
+  height: 145px;
+  border-radius: 20px;
+  padding: 4px 14px 14px;
+  border: 2px solid transparent;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-start;
+  overflow: hidden;
+  transition: border-color 0.16s ease, transform 0.16s ease;
+}
+
+.chapter-card:hover {
+  transform: translateY(-1px);
+}
+
+.chapter-card--selected {
+  border-color: var(--ink-forest);
+}
+
+.chapter-card__illus {
+  position: absolute;
+  top: 2px;
+  left: 50%;
+  transform: translateX(-46%);
+  pointer-events: none;
+}
+
+.chapter-card__check {
+  position: absolute;
+  top: 10px;
+  right: 11px;
+  width: 23px;
+  height: 23px;
+  border-radius: 12px;
+  background: var(--ink-forest);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.chapter-card__age {
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--ink-forest);
+  line-height: 1.3;
+  margin-bottom: 3px;
+}
+
+.chapter-card__title {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--ink-forest);
+  line-height: 1.3;
+}
+
+/* Lifestyle pills */
+.lifestyle-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.lifestyle-pill {
+  height: 35px;
+  padding: 0 13px;
+  border-radius: 18px;
+  border: 1px solid var(--border-stone);
+  background: var(--surface-ivory);
+  color: var(--ink-forest);
+  font-size: 12px;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.lifestyle-pill--selected {
+  background: var(--ink-forest);
+  border-color: var(--ink-forest);
+  color: var(--bg-cream);
+}
+
+/* Step 2: Age-personalized carbon questions */
+.step2-chapter-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  border-radius: 14px;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--ink-forest);
+  margin-bottom: 14px;
+}
+
+.question-block {
+  margin-bottom: 18px;
+}
+
+.question-block__title {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ink-forest);
+  margin-bottom: 9px;
+}
+
+.question-options {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.question-option {
+  width: 100%;
+  padding: 11px 14px;
+  border-radius: 15px;
+  border: 1px solid var(--border-stone);
+  background: var(--surface-ivory);
+  color: var(--ink-forest);
+  font-size: 13px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.question-option--selected {
+  background: var(--pastel-sage);
+  border-color: var(--ink-forest);
+  font-weight: 700;
+}
+
+.question-option__dot {
+  width: 18px;
+  height: 18px;
+  border-radius: 9px;
+  border: 1.5px solid var(--border-stone);
+  background: var(--surface-ivory);
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.question-option--selected .question-option__dot {
+  background: var(--ink-forest);
+  border-color: var(--ink-forest);
+}
+
+/* Footer */
+.personalization-footer {
+  padding: 6px 24px 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex-shrink: 0;
+  background: var(--bg-cream);
+}
+
+.personalization-footer__note {
+  font-size: 11px;
+  color: var(--ink-sage);
+  text-align: center;
+}
+
+.personalization-skip {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--ink-sage);
+  text-align: center;
+  padding: 4px 8px;
+  align-self: center;
+}
+
+.personalization-skip:hover {
+  color: var(--ink-forest);
+  text-decoration: underline;
+}

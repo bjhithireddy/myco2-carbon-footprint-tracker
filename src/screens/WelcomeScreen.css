@@ -1,0 +1,165 @@
+.welcome-screen {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  background-color: var(--bg-cream);
+  /* Subtle warm organic paper flecks matching Figma */
+  background-image:
+    radial-gradient(rgba(101, 118, 107, 0.16) 1px, transparent 1px),
+    radial-gradient(rgba(36, 72, 62, 0.1) 1px, transparent 1px);
+  background-size: 73px 127px, 111px 93px;
+  background-position: 17px 3px, 46px 60px;
+}
+
+.welcome-story {
+  padding: 11px 24px 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  flex: 1;
+}
+
+.welcome-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 26px;
+}
+
+.welcome-brand__name {
+  font-size: 30px;
+  font-weight: 700;
+  color: var(--ink-forest);
+  line-height: 1.25;
+  letter-spacing: -0.015em;
+}
+
+.welcome-badge {
+  background: var(--pastel-sage);
+  color: var(--ink-forest);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  padding: 6px 14px;
+  border-radius: 14px;
+  margin-bottom: 20px;
+}
+
+.welcome-headline {
+  font-family: var(--font-serif);
+  font-size: 36px;
+  font-weight: 400;
+  line-height: 1.3;
+  color: var(--ink-forest);
+  margin-bottom: 16px;
+}
+
+.welcome-planet-wrap {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+@media (max-width: 375px) {
+  .welcome-headline {
+    font-size: 31px;
+  }
+
+  .welcome-planet-wrap {
+    transform: scale(0.9);
+    margin-block: 4px;
+  }
+}
+
+.welcome-subtitle {
+  font-size: 16px;
+  line-height: 1.35;
+  color: var(--ink-sage);
+}
+
+.welcome-actions {
+  padding: 0 24px 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.welcome-footnote {
+  font-size: 11px;
+  color: var(--ink-sage);
+  text-align: center;
+  margin-top: 4px;
+}
+
+/* Login modal inside Welcome */
+.login-sheet__subtitle {
+  font-size: 13px;
+  color: var(--ink-sage);
+  margin-bottom: 16px;
+}
+
+.login-sheet__chapters {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.login-sheet__chapter-btn {
+  padding: 12px;
+  border-radius: 16px;
+  border: 1.5px solid var(--border-stone);
+  background: var(--bg-cream);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.login-sheet__chapter-btn--selected {
+  border-color: var(--ink-forest);
+  background: var(--pastel-sage);
+}
+
+.login-sheet__chapter-age {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ink-forest);
+}
+
+.login-sheet__chapter-name {
+  font-size: 12px;
+  color: var(--ink-sage);
+}
+
+.login-sheet__input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+
+.login-sheet__label {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--ink-forest);
+}
+
+.login-sheet__input {
+  height: 44px;
+  border-radius: 14px;
+  border: 1px solid var(--border-stone);
+  background: var(--bg-cream);
+  padding: 0 14px;
+  font-size: 14px;
+  color: var(--ink-forest);
+}
+
+.login-sheet__input:focus {
+  outline: 2px solid var(--ink-forest);
+  border-color: var(--ink-forest);
+}
